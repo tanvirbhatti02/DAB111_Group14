@@ -28,6 +28,15 @@ We store this data in a SQLite database and make it accessible through a simple 
 
 ---
 
+### How to run the app
+
+- **Source:** Install python
+- **Clone directory:** git clone https://github.com/ajain8161/DAB111_Group14.git
+- **Open CMD:** Navigate to the website/ folder and run: py app.py
+- **you should see:*** Running on http://127.0.0.1:5000
+- **Open this on chrome
+
+
 ### Project Folder Layout
 DAB111_GroupProject/
 │

@@ -1,10 +1,11 @@
-from flask import Flask, render_template_string, request
+from flask import Flask, render_template, render_template_string, request
 import sqlite3
 from pathlib import Path
 
 app = Flask(__name__)
 
-DB_PATH = Path(r"C:\Users\91623\DAB111_GroupProject\database\app.db")
+BASE_DIR = Path(__file__).resolve().parents[1]
+DB_PATH = BASE_DIR / "database" / "app.db"
 
 HTML = '''
 <h1>Earthquake Database</h1>
